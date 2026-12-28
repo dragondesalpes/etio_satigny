@@ -293,6 +293,29 @@
       font-size: 0.9rem;
       color: var(--muted);
     }
+    .days-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-top: 0.5rem;
+    }
+    .day-badge {
+      background: var(--primary-soft);
+      border: 1px solid #f4d6ca;
+      border-radius: 8px;
+      padding: 0.3rem 0.55rem;
+      font-size: 0.8rem;
+      line-height: 1.3;
+      color: var(--text);
+      text-align: center;
+    }
+    .day-badge b {
+      display: block;
+      color: var(--primary);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
 
     /* Cartes & Grilles */
     .grid-3 {
@@ -622,11 +645,19 @@
       <div class="hero-schedule-bar">
         <div class="schedule-block">
           <strong>Satigny — Cabinet Physio'Logic</strong>
-          <p>Rte du Mandement 147, CH-1242 Satigny<br />Lun 13h30–18h45 · Mar 8h30–14h · Ven 8h30–19h</p>
+          <p>Rte du Mandement 147, CH-1242 Satigny</p>
+          <div class="days-grid">
+            <span class="day-badge"><b>Lun</b> 13h30–18h45</span>
+            <span class="day-badge"><b>Mar</b> 8h30–14h00</span>
+            <span class="day-badge"><b>Ven</b> 8h30–19h00</span>
+          </div>
         </div>
         <div class="schedule-block">
           <strong>Genève — Centre d'Étiopathie</strong>
-          <p>Rue du Pré-Jérôme 20, CH-1205 Genève<br />Mar 15h00–20h00</p>
+          <p>Rue du Pré-Jérôme 20, CH-1205 Genève</p>
+          <div class="days-grid">
+            <span class="day-badge"><b>Mar</b> 15h00–20h00</span>
+          </div>
         </div>
         <div class="schedule-block">
           <strong>Contact direct</strong>
